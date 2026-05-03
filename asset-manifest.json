@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/nithin-portfolio/static/css/main.43fa2eef.css",
+    "main.js": "/nithin-portfolio/static/js/main.bc6cf296.js",
+    "index.html": "/nithin-portfolio/index.html",
+    "main.43fa2eef.css.map": "/nithin-portfolio/static/css/main.43fa2eef.css.map",
+    "main.bc6cf296.js.map": "/nithin-portfolio/static/js/main.bc6cf296.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.43fa2eef.css",
+    "static/js/main.bc6cf296.js"
+  ]
+}
