@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nithin T - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #fff;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #333;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.9em;
+        }
+        
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .section-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        
+        .job, .project-item, .education-item {
+            margin-bottom: 20px;
+        }
+        
+        .job-header, .project-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .company-name, .project-title {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .job-title {
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        
+        .date {
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+        
+        ul li {
+            margin-bottom: 5px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 10px;
+        }
+        
+        .skill-category h4 {
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-decoration: underline;
+        }
+        
+        .skill-category ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .skill-category li {
+            margin-bottom: 3px;
+            font-size: 0.9em;
+        }
+        
+        .cert-list {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .cert-list li:before {
+            content: "✓ ";
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        
+        @media print {
+            body {
+                padding: 20px;
+            }
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 0.95em;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        
+        .print-btn:hover {
+            background: #555;
+        }
+        
+        @media (max-width: 768px) {
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">
+        ⬇ Download / Print PDF
+    </button>
+
+    <div class="header">
+        <h1>NITHIN T</h1>
+        <div class="contact-info">
+            <span>📞 7094043081</span>
+            <span>✉️ nithinthennarasu@gmail.com</span>
+            <span>🔗 linkedin.com/in/nithin-t-5a3bb024b</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Profile Summary</h2>
+        <p>
+            Computer Science graduate with 1 year of professional experience in web development and ERP systems. 
+            Skilled in building responsive frontend applications using React.js, Node.js, SQL, and Java. 
+            Actively leverage AI tools to enhance development productivity, debugging efficiency, and solution optimization. 
+            Passionate about learning modern technologies and continuously improving skills to build scalable, 
+            high-performance applications.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Professional Experience</h2>
+        
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="company-name">BONBLOC TECHNOLOGIES</div>
+                    <div class="job-title">Odoo and Web Developer</div>
+                </div>
+                <div class="date">June 2024 - November 2024 (6 Months)</div>
+            </div>
+            <ul>
+                <li>Customized and developed Odoo ERP modules based on business requirements.</li>
+                <li>Developed UI components using HTML, CSS, XML, and JavaScript.</li>
+                <li>Participated in real-time client project development and testing.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="company-name">TIBURA SOLUTIONS</div>
+                    <div class="job-title">Frontend Developer</div>
+                </div>
+                <div class="date">September 2025 - February 2026 (6 Months)</div>
+            </div>
+            <ul>
+                <li>Developed responsive web applications using React.js and Vue.js.</li>
+                <li>Integrated REST APIs and handled frontend-backend communication.</li>
+                <li>Improved performance and resolved production-level issues.</li>
+                <li>Utilized AI tools for code optimization, debugging, documentation, and rapid development.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Projects</h2>
+        
+        <div class="project-item">
+            <div class="project-header">
+                <div class="project-title">TVS Certified Enterprise Application</div>
+            </div>
+            <p>Developed and integrated responsive frontend modules and backend APIs with secure authentication and database connectivity following enterprise development standards.</p>
+        </div>
+
+        <div class="project-item">
+            <div class="project-header">
+                <div class="project-title">Retail Shop Management System (Odoo ERP)</div>
+            </div>
+            <p>Built and customized an ERP-based retail management module with inventory tracking, billing, customer management, and role-based access control.</p>
+        </div>
+
+        <div class="project-item">
+            <div class="project-header">
+                <div class="project-title">E-Commerce Web Application</div>
+            </div>
+            <p>Developed a full-stack e-commerce platform with product management, cart functionality, REST API integration, and secure JWT-based authentication.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Professional Certificates</h2>
+        <ul class="cert-list">
+            <li>Oracle Java - ISQL Global</li>
+            <li>SQL & PL/SQL - ISQL Global</li>
+            <li>Cybersecurity & Ethical Hacking Workshop - NIIT</li>
+            <li>JavaScript Course - INLUSTRO Pvt Ltd</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="education-item">
+            <div class="job-header">
+                <div>
+                    <div class="company-name">Saranathan College Of Engineering</div>
+                    <div class="job-title">Bachelor of Engineering - Computer Science</div>
+                </div>
+                <div class="date">CGPA: 8.23</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h4>SKILLS</h4>
+                <ul>
+                    <li>React.js</li>
+                    <li>Vue.js</li>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>TOOLS</h4>
+                <ul>
+                    <li>VS Code</li>
+                    <li>Kiro AI Assistant</li>
+                    <li>Postman/API Testing</li>
+                    <li>MySQL Workbench</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>AI TOOLS</h4>
+                <ul>
+                    <li>ChatGPT</li>
+                    <li>Claude AI</li>
+                    <li>Perplexity AI</li>
+                    <li>Amazon Q</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>LANGUAGES</h4>
+                <ul>
+                    <li>English</li>
+                    <li>Tamil</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
